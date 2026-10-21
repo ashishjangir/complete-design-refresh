@@ -56,8 +56,7 @@ function SipTrackMark({ size = "md" }: { size?: "sm" | "md" }) {
   const icon = size === "sm" ? "h-3.5 w-3.5" : "h-4.5 w-4.5";
   return (
     <div
-      className={`relative flex ${box} items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)]`}
-      style={{ backgroundImage: "var(--gradient-primary)" }}
+      className={`relative flex ${box} items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-[var(--shadow-elegant)]`}
     >
       <Truck className={icon} />
       <span className="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 items-center justify-center rounded-full bg-success ring-2 ring-background" />
@@ -73,7 +72,7 @@ function Landing() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           <Link to="/" className="flex items-center gap-2.5">
             <SipTrackMark />
-            <span className="text-lg font-bold tracking-tight">SipTrack</span>
+            <span className="font-display text-xl font-extrabold tracking-tight">SipTrack</span>
           </Link>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
             <a href="#verticals" className="hover:text-foreground transition-colors">Who it's for</a>
@@ -94,15 +93,14 @@ function Landing() {
       </header>
 
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-background">
-        <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-secondary/60 via-background to-background" />
-        <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[40rem] w-[40rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl" />
+      <section className="dark relative isolate overflow-hidden text-foreground" style={{ backgroundImage: "var(--gradient-hero)" }}>
+                <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[40rem] w-[40rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl" />
         <div className="pointer-events-none absolute top-40 -right-32 -z-10 h-96 w-96 rounded-full bg-accent/20 blur-3xl" />
         <div
           className="pointer-events-none absolute inset-0 -z-10 opacity-[0.04]"
           style={{
             backgroundImage:
-              "linear-gradient(hsl(var(--foreground)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)",
+              "linear-gradient(var(--foreground) 1px, transparent 1px), linear-gradient(90deg, var(--foreground) 1px, transparent 1px)",
             backgroundSize: "56px 56px",
             maskImage: "radial-gradient(ellipse at center, black 40%, transparent 75%)",
           }}
@@ -120,9 +118,9 @@ function Landing() {
               <ArrowRight className="h-3 w-3 text-muted-foreground" />
             </a>
 
-            <h1 className="mt-6 text-4xl font-bold leading-[1.05] tracking-tight text-foreground md:text-6xl lg:text-[4.25rem]">
+            <h1 className="mt-6 font-display text-5xl font-extrabold leading-[0.95] tracking-tight text-foreground md:text-7xl lg:text-[5.5rem]">
               The multipurpose OS for{" "}
-              <span className="bg-gradient-to-r from-primary via-primary-glow to-accent bg-clip-text text-transparent">
+              <span className="italic text-primary">
                 subscription delivery
               </span>{" "}
               businesses.
