@@ -10,33 +10,644 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SignupRouteImport } from './routes/signup'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as AdminIndexRouteImport } from './routes/admin.index'
+import { Route as AdminAccountingRouteImport } from './routes/admin.accounting'
+import { Route as AdminBulkDeliveryRouteImport } from './routes/admin.bulk-delivery'
+import { Route as AdminDeliveryBoysRouteImport } from './routes/admin.delivery-boys'
+import { Route as AdminInvoicesRouteImport } from './routes/admin.invoices'
+import { Route as AdminPaymentsRouteImport } from './routes/admin.payments'
+import { Route as AdminProductsRouteImport } from './routes/admin.products'
+import { Route as AdminProfileRouteImport } from './routes/admin.profile'
+import { Route as AdminReportsRouteImport } from './routes/admin.reports'
+import { Route as AdminRoutesRouteImport } from './routes/admin.routes'
+import { Route as AdminSubscriptionRouteImport } from './routes/admin.subscription'
+import { Route as DeliveryIndexRouteImport } from './routes/delivery.index'
+import { Route as DeliveryHistoryRouteImport } from './routes/delivery.history'
+import { Route as DeliveryQueueRouteImport } from './routes/delivery.queue'
+import { Route as SalesIndexRouteImport } from './routes/sales.index'
+import { Route as SalesOrderIdRouteImport } from './routes/sales.$orderId'
+import { Route as SalesNewRouteImport } from './routes/sales.new'
+import { Route as SalesWalkInRouteImport } from './routes/sales.walk-in'
+import { Route as SuperadminIndexRouteImport } from './routes/superadmin.index'
+import { Route as SuperadminContactEnquiriesRouteImport } from './routes/superadmin.contact-enquiries'
+import { Route as SuperadminCreateRouteImport } from './routes/superadmin.create'
+import { Route as SuperadminPaymentsRouteImport } from './routes/superadmin.payments'
+import { Route as SuperadminReportsRouteImport } from './routes/superadmin.reports'
+import { Route as SuperadminTenantsRouteImport } from './routes/superadmin.tenants'
+import { Route as AdminAccountingIndexRouteImport } from './routes/admin.accounting.index'
+import { Route as AdminAccountingAccountHeadsRouteImport } from './routes/admin.accounting.account-heads'
+import { Route as AdminAccountingBalanceSheetRouteImport } from './routes/admin.accounting.balance-sheet'
+import { Route as AdminAccountingLedgerRouteImport } from './routes/admin.accounting.ledger'
+import { Route as AdminAccountingPnlRouteImport } from './routes/admin.accounting.pnl'
+import { Route as AdminAccountingTrialBalanceRouteImport } from './routes/admin.accounting.trial-balance'
+import { Route as AdminAccountingVouchersRouteImport } from './routes/admin.accounting.vouchers'
+import { Route as AdminCustomersIndexRouteImport } from './routes/admin.customers.index'
+import { Route as AdminCustomersCustomerIdRouteImport } from './routes/admin.customers.$customerId'
+import { Route as AdminInvoicesIndexRouteImport } from './routes/admin.invoices.index'
+import { Route as AdminInvoicesInvoiceIdRouteImport } from './routes/admin.invoices.$invoiceId'
+import { Route as AdminReportsIndexRouteImport } from './routes/admin.reports.index'
+import { Route as AdminReportsDeliveriesRouteImport } from './routes/admin.reports.deliveries'
+import { Route as AdminReportsLedgerRouteImport } from './routes/admin.reports.ledger'
+import { Route as AdminReportsOutstandingRouteImport } from './routes/admin.reports.outstanding'
+import { Route as AdminRouteSequenceRouteIdRouteImport } from './routes/admin.route-sequence.$routeId'
+import { Route as AdminSubscriptionIndexRouteImport } from './routes/admin.subscription.index'
+import { Route as AdminSubscriptionCancelRouteImport } from './routes/admin.subscription.cancel'
+import { Route as AdminSubscriptionSuccessRouteImport } from './routes/admin.subscription.success'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignupRoute = SignupRouteImport.update({
+  id: '/signup',
+  path: '/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/admin/',
+  path: '/admin/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminAccountingRoute = AdminAccountingRouteImport.update({
+  id: '/admin/accounting',
+  path: '/admin/accounting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminBulkDeliveryRoute = AdminBulkDeliveryRouteImport.update({
+  id: '/admin/bulk-delivery',
+  path: '/admin/bulk-delivery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminDeliveryBoysRoute = AdminDeliveryBoysRouteImport.update({
+  id: '/admin/delivery-boys',
+  path: '/admin/delivery-boys',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminInvoicesRoute = AdminInvoicesRouteImport.update({
+  id: '/admin/invoices',
+  path: '/admin/invoices',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPaymentsRoute = AdminPaymentsRouteImport.update({
+  id: '/admin/payments',
+  path: '/admin/payments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminProductsRoute = AdminProductsRouteImport.update({
+  id: '/admin/products',
+  path: '/admin/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminProfileRoute = AdminProfileRouteImport.update({
+  id: '/admin/profile',
+  path: '/admin/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminReportsRoute = AdminReportsRouteImport.update({
+  id: '/admin/reports',
+  path: '/admin/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoutesRoute = AdminRoutesRouteImport.update({
+  id: '/admin/routes',
+  path: '/admin/routes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminSubscriptionRoute = AdminSubscriptionRouteImport.update({
+  id: '/admin/subscription',
+  path: '/admin/subscription',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeliveryIndexRoute = DeliveryIndexRouteImport.update({
+  id: '/delivery/',
+  path: '/delivery/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeliveryHistoryRoute = DeliveryHistoryRouteImport.update({
+  id: '/delivery/history',
+  path: '/delivery/history',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeliveryQueueRoute = DeliveryQueueRouteImport.update({
+  id: '/delivery/queue',
+  path: '/delivery/queue',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalesIndexRoute = SalesIndexRouteImport.update({
+  id: '/sales/',
+  path: '/sales/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalesOrderIdRoute = SalesOrderIdRouteImport.update({
+  id: '/sales/$orderId',
+  path: '/sales/$orderId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalesNewRoute = SalesNewRouteImport.update({
+  id: '/sales/new',
+  path: '/sales/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalesWalkInRoute = SalesWalkInRouteImport.update({
+  id: '/sales/walk-in',
+  path: '/sales/walk-in',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminIndexRoute = SuperadminIndexRouteImport.update({
+  id: '/superadmin/',
+  path: '/superadmin/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminContactEnquiriesRoute =
+  SuperadminContactEnquiriesRouteImport.update({
+    id: '/superadmin/contact-enquiries',
+    path: '/superadmin/contact-enquiries',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SuperadminCreateRoute = SuperadminCreateRouteImport.update({
+  id: '/superadmin/create',
+  path: '/superadmin/create',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminPaymentsRoute = SuperadminPaymentsRouteImport.update({
+  id: '/superadmin/payments',
+  path: '/superadmin/payments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminReportsRoute = SuperadminReportsRouteImport.update({
+  id: '/superadmin/reports',
+  path: '/superadmin/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminTenantsRoute = SuperadminTenantsRouteImport.update({
+  id: '/superadmin/tenants',
+  path: '/superadmin/tenants',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminAccountingIndexRoute = AdminAccountingIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminAccountingRoute,
+} as any)
+const AdminAccountingAccountHeadsRoute =
+  AdminAccountingAccountHeadsRouteImport.update({
+    id: '/account-heads',
+    path: '/account-heads',
+    getParentRoute: () => AdminAccountingRoute,
+  } as any)
+const AdminAccountingBalanceSheetRoute =
+  AdminAccountingBalanceSheetRouteImport.update({
+    id: '/balance-sheet',
+    path: '/balance-sheet',
+    getParentRoute: () => AdminAccountingRoute,
+  } as any)
+const AdminAccountingLedgerRoute = AdminAccountingLedgerRouteImport.update({
+  id: '/ledger',
+  path: '/ledger',
+  getParentRoute: () => AdminAccountingRoute,
+} as any)
+const AdminAccountingPnlRoute = AdminAccountingPnlRouteImport.update({
+  id: '/pnl',
+  path: '/pnl',
+  getParentRoute: () => AdminAccountingRoute,
+} as any)
+const AdminAccountingTrialBalanceRoute =
+  AdminAccountingTrialBalanceRouteImport.update({
+    id: '/trial-balance',
+    path: '/trial-balance',
+    getParentRoute: () => AdminAccountingRoute,
+  } as any)
+const AdminAccountingVouchersRoute = AdminAccountingVouchersRouteImport.update({
+  id: '/vouchers',
+  path: '/vouchers',
+  getParentRoute: () => AdminAccountingRoute,
+} as any)
+const AdminCustomersIndexRoute = AdminCustomersIndexRouteImport.update({
+  id: '/admin/customers/',
+  path: '/admin/customers/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminCustomersCustomerIdRoute =
+  AdminCustomersCustomerIdRouteImport.update({
+    id: '/admin/customers/$customerId',
+    path: '/admin/customers/$customerId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AdminInvoicesIndexRoute = AdminInvoicesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminInvoicesRoute,
+} as any)
+const AdminInvoicesInvoiceIdRoute = AdminInvoicesInvoiceIdRouteImport.update({
+  id: '/$invoiceId',
+  path: '/$invoiceId',
+  getParentRoute: () => AdminInvoicesRoute,
+} as any)
+const AdminReportsIndexRoute = AdminReportsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminReportsRoute,
+} as any)
+const AdminReportsDeliveriesRoute = AdminReportsDeliveriesRouteImport.update({
+  id: '/deliveries',
+  path: '/deliveries',
+  getParentRoute: () => AdminReportsRoute,
+} as any)
+const AdminReportsLedgerRoute = AdminReportsLedgerRouteImport.update({
+  id: '/ledger',
+  path: '/ledger',
+  getParentRoute: () => AdminReportsRoute,
+} as any)
+const AdminReportsOutstandingRoute = AdminReportsOutstandingRouteImport.update({
+  id: '/outstanding',
+  path: '/outstanding',
+  getParentRoute: () => AdminReportsRoute,
+} as any)
+const AdminRouteSequenceRouteIdRoute =
+  AdminRouteSequenceRouteIdRouteImport.update({
+    id: '/admin/route-sequence/$routeId',
+    path: '/admin/route-sequence/$routeId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AdminSubscriptionIndexRoute = AdminSubscriptionIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminSubscriptionRoute,
+} as any)
+const AdminSubscriptionCancelRoute = AdminSubscriptionCancelRouteImport.update({
+  id: '/cancel',
+  path: '/cancel',
+  getParentRoute: () => AdminSubscriptionRoute,
+} as any)
+const AdminSubscriptionSuccessRoute =
+  AdminSubscriptionSuccessRouteImport.update({
+    id: '/success',
+    path: '/success',
+    getParentRoute: () => AdminSubscriptionRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/login': typeof LoginRoute
+  '/privacy': typeof PrivacyRoute
+  '/signup': typeof SignupRoute
+  '/terms': typeof TermsRoute
+  '/admin/accounting': typeof AdminAccountingRouteWithChildren
+  '/admin/bulk-delivery': typeof AdminBulkDeliveryRoute
+  '/admin/delivery-boys': typeof AdminDeliveryBoysRoute
+  '/admin/invoices': typeof AdminInvoicesRouteWithChildren
+  '/admin/payments': typeof AdminPaymentsRoute
+  '/admin/products': typeof AdminProductsRoute
+  '/admin/profile': typeof AdminProfileRoute
+  '/admin/reports': typeof AdminReportsRouteWithChildren
+  '/admin/routes': typeof AdminRoutesRoute
+  '/admin/subscription': typeof AdminSubscriptionRouteWithChildren
+  '/delivery/history': typeof DeliveryHistoryRoute
+  '/delivery/queue': typeof DeliveryQueueRoute
+  '/sales/$orderId': typeof SalesOrderIdRoute
+  '/sales/new': typeof SalesNewRoute
+  '/sales/walk-in': typeof SalesWalkInRoute
+  '/superadmin/contact-enquiries': typeof SuperadminContactEnquiriesRoute
+  '/superadmin/create': typeof SuperadminCreateRoute
+  '/superadmin/payments': typeof SuperadminPaymentsRoute
+  '/superadmin/reports': typeof SuperadminReportsRoute
+  '/superadmin/tenants': typeof SuperadminTenantsRoute
+  '/admin/': typeof AdminIndexRoute
+  '/delivery/': typeof DeliveryIndexRoute
+  '/sales/': typeof SalesIndexRoute
+  '/superadmin/': typeof SuperadminIndexRoute
+  '/admin/accounting/account-heads': typeof AdminAccountingAccountHeadsRoute
+  '/admin/accounting/balance-sheet': typeof AdminAccountingBalanceSheetRoute
+  '/admin/accounting/ledger': typeof AdminAccountingLedgerRoute
+  '/admin/accounting/pnl': typeof AdminAccountingPnlRoute
+  '/admin/accounting/trial-balance': typeof AdminAccountingTrialBalanceRoute
+  '/admin/accounting/vouchers': typeof AdminAccountingVouchersRoute
+  '/admin/customers/$customerId': typeof AdminCustomersCustomerIdRoute
+  '/admin/invoices/$invoiceId': typeof AdminInvoicesInvoiceIdRoute
+  '/admin/reports/deliveries': typeof AdminReportsDeliveriesRoute
+  '/admin/reports/ledger': typeof AdminReportsLedgerRoute
+  '/admin/reports/outstanding': typeof AdminReportsOutstandingRoute
+  '/admin/route-sequence/$routeId': typeof AdminRouteSequenceRouteIdRoute
+  '/admin/subscription/cancel': typeof AdminSubscriptionCancelRoute
+  '/admin/subscription/success': typeof AdminSubscriptionSuccessRoute
+  '/admin/accounting/': typeof AdminAccountingIndexRoute
+  '/admin/customers/': typeof AdminCustomersIndexRoute
+  '/admin/invoices/': typeof AdminInvoicesIndexRoute
+  '/admin/reports/': typeof AdminReportsIndexRoute
+  '/admin/subscription/': typeof AdminSubscriptionIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/login': typeof LoginRoute
+  '/privacy': typeof PrivacyRoute
+  '/signup': typeof SignupRoute
+  '/terms': typeof TermsRoute
+  '/admin/bulk-delivery': typeof AdminBulkDeliveryRoute
+  '/admin/delivery-boys': typeof AdminDeliveryBoysRoute
+  '/admin/payments': typeof AdminPaymentsRoute
+  '/admin/products': typeof AdminProductsRoute
+  '/admin/profile': typeof AdminProfileRoute
+  '/admin/routes': typeof AdminRoutesRoute
+  '/delivery/history': typeof DeliveryHistoryRoute
+  '/delivery/queue': typeof DeliveryQueueRoute
+  '/sales/$orderId': typeof SalesOrderIdRoute
+  '/sales/new': typeof SalesNewRoute
+  '/sales/walk-in': typeof SalesWalkInRoute
+  '/superadmin/contact-enquiries': typeof SuperadminContactEnquiriesRoute
+  '/superadmin/create': typeof SuperadminCreateRoute
+  '/superadmin/payments': typeof SuperadminPaymentsRoute
+  '/superadmin/reports': typeof SuperadminReportsRoute
+  '/superadmin/tenants': typeof SuperadminTenantsRoute
+  '/admin': typeof AdminIndexRoute
+  '/delivery': typeof DeliveryIndexRoute
+  '/sales': typeof SalesIndexRoute
+  '/superadmin': typeof SuperadminIndexRoute
+  '/admin/accounting/account-heads': typeof AdminAccountingAccountHeadsRoute
+  '/admin/accounting/balance-sheet': typeof AdminAccountingBalanceSheetRoute
+  '/admin/accounting/ledger': typeof AdminAccountingLedgerRoute
+  '/admin/accounting/pnl': typeof AdminAccountingPnlRoute
+  '/admin/accounting/trial-balance': typeof AdminAccountingTrialBalanceRoute
+  '/admin/accounting/vouchers': typeof AdminAccountingVouchersRoute
+  '/admin/customers/$customerId': typeof AdminCustomersCustomerIdRoute
+  '/admin/invoices/$invoiceId': typeof AdminInvoicesInvoiceIdRoute
+  '/admin/reports/deliveries': typeof AdminReportsDeliveriesRoute
+  '/admin/reports/ledger': typeof AdminReportsLedgerRoute
+  '/admin/reports/outstanding': typeof AdminReportsOutstandingRoute
+  '/admin/route-sequence/$routeId': typeof AdminRouteSequenceRouteIdRoute
+  '/admin/subscription/cancel': typeof AdminSubscriptionCancelRoute
+  '/admin/subscription/success': typeof AdminSubscriptionSuccessRoute
+  '/admin/accounting': typeof AdminAccountingIndexRoute
+  '/admin/customers': typeof AdminCustomersIndexRoute
+  '/admin/invoices': typeof AdminInvoicesIndexRoute
+  '/admin/reports': typeof AdminReportsIndexRoute
+  '/admin/subscription': typeof AdminSubscriptionIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/login': typeof LoginRoute
+  '/privacy': typeof PrivacyRoute
+  '/signup': typeof SignupRoute
+  '/terms': typeof TermsRoute
+  '/admin/accounting': typeof AdminAccountingRouteWithChildren
+  '/admin/bulk-delivery': typeof AdminBulkDeliveryRoute
+  '/admin/delivery-boys': typeof AdminDeliveryBoysRoute
+  '/admin/invoices': typeof AdminInvoicesRouteWithChildren
+  '/admin/payments': typeof AdminPaymentsRoute
+  '/admin/products': typeof AdminProductsRoute
+  '/admin/profile': typeof AdminProfileRoute
+  '/admin/reports': typeof AdminReportsRouteWithChildren
+  '/admin/routes': typeof AdminRoutesRoute
+  '/admin/subscription': typeof AdminSubscriptionRouteWithChildren
+  '/delivery/history': typeof DeliveryHistoryRoute
+  '/delivery/queue': typeof DeliveryQueueRoute
+  '/sales/$orderId': typeof SalesOrderIdRoute
+  '/sales/new': typeof SalesNewRoute
+  '/sales/walk-in': typeof SalesWalkInRoute
+  '/superadmin/contact-enquiries': typeof SuperadminContactEnquiriesRoute
+  '/superadmin/create': typeof SuperadminCreateRoute
+  '/superadmin/payments': typeof SuperadminPaymentsRoute
+  '/superadmin/reports': typeof SuperadminReportsRoute
+  '/superadmin/tenants': typeof SuperadminTenantsRoute
+  '/admin/': typeof AdminIndexRoute
+  '/delivery/': typeof DeliveryIndexRoute
+  '/sales/': typeof SalesIndexRoute
+  '/superadmin/': typeof SuperadminIndexRoute
+  '/admin/accounting/account-heads': typeof AdminAccountingAccountHeadsRoute
+  '/admin/accounting/balance-sheet': typeof AdminAccountingBalanceSheetRoute
+  '/admin/accounting/ledger': typeof AdminAccountingLedgerRoute
+  '/admin/accounting/pnl': typeof AdminAccountingPnlRoute
+  '/admin/accounting/trial-balance': typeof AdminAccountingTrialBalanceRoute
+  '/admin/accounting/vouchers': typeof AdminAccountingVouchersRoute
+  '/admin/customers/$customerId': typeof AdminCustomersCustomerIdRoute
+  '/admin/invoices/$invoiceId': typeof AdminInvoicesInvoiceIdRoute
+  '/admin/reports/deliveries': typeof AdminReportsDeliveriesRoute
+  '/admin/reports/ledger': typeof AdminReportsLedgerRoute
+  '/admin/reports/outstanding': typeof AdminReportsOutstandingRoute
+  '/admin/route-sequence/$routeId': typeof AdminRouteSequenceRouteIdRoute
+  '/admin/subscription/cancel': typeof AdminSubscriptionCancelRoute
+  '/admin/subscription/success': typeof AdminSubscriptionSuccessRoute
+  '/admin/accounting/': typeof AdminAccountingIndexRoute
+  '/admin/customers/': typeof AdminCustomersIndexRoute
+  '/admin/invoices/': typeof AdminInvoicesIndexRoute
+  '/admin/reports/': typeof AdminReportsIndexRoute
+  '/admin/subscription/': typeof AdminSubscriptionIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/contact'
+    | '/login'
+    | '/privacy'
+    | '/signup'
+    | '/terms'
+    | '/admin/accounting'
+    | '/admin/bulk-delivery'
+    | '/admin/delivery-boys'
+    | '/admin/invoices'
+    | '/admin/payments'
+    | '/admin/products'
+    | '/admin/profile'
+    | '/admin/reports'
+    | '/admin/routes'
+    | '/admin/subscription'
+    | '/delivery/history'
+    | '/delivery/queue'
+    | '/sales/$orderId'
+    | '/sales/new'
+    | '/sales/walk-in'
+    | '/superadmin/contact-enquiries'
+    | '/superadmin/create'
+    | '/superadmin/payments'
+    | '/superadmin/reports'
+    | '/superadmin/tenants'
+    | '/admin/'
+    | '/delivery/'
+    | '/sales/'
+    | '/superadmin/'
+    | '/admin/accounting/account-heads'
+    | '/admin/accounting/balance-sheet'
+    | '/admin/accounting/ledger'
+    | '/admin/accounting/pnl'
+    | '/admin/accounting/trial-balance'
+    | '/admin/accounting/vouchers'
+    | '/admin/customers/$customerId'
+    | '/admin/invoices/$invoiceId'
+    | '/admin/reports/deliveries'
+    | '/admin/reports/ledger'
+    | '/admin/reports/outstanding'
+    | '/admin/route-sequence/$routeId'
+    | '/admin/subscription/cancel'
+    | '/admin/subscription/success'
+    | '/admin/accounting/'
+    | '/admin/customers/'
+    | '/admin/invoices/'
+    | '/admin/reports/'
+    | '/admin/subscription/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/contact'
+    | '/login'
+    | '/privacy'
+    | '/signup'
+    | '/terms'
+    | '/admin/bulk-delivery'
+    | '/admin/delivery-boys'
+    | '/admin/payments'
+    | '/admin/products'
+    | '/admin/profile'
+    | '/admin/routes'
+    | '/delivery/history'
+    | '/delivery/queue'
+    | '/sales/$orderId'
+    | '/sales/new'
+    | '/sales/walk-in'
+    | '/superadmin/contact-enquiries'
+    | '/superadmin/create'
+    | '/superadmin/payments'
+    | '/superadmin/reports'
+    | '/superadmin/tenants'
+    | '/admin'
+    | '/delivery'
+    | '/sales'
+    | '/superadmin'
+    | '/admin/accounting/account-heads'
+    | '/admin/accounting/balance-sheet'
+    | '/admin/accounting/ledger'
+    | '/admin/accounting/pnl'
+    | '/admin/accounting/trial-balance'
+    | '/admin/accounting/vouchers'
+    | '/admin/customers/$customerId'
+    | '/admin/invoices/$invoiceId'
+    | '/admin/reports/deliveries'
+    | '/admin/reports/ledger'
+    | '/admin/reports/outstanding'
+    | '/admin/route-sequence/$routeId'
+    | '/admin/subscription/cancel'
+    | '/admin/subscription/success'
+    | '/admin/accounting'
+    | '/admin/customers'
+    | '/admin/invoices'
+    | '/admin/reports'
+    | '/admin/subscription'
+  id:
+    | '__root__'
+    | '/'
+    | '/contact'
+    | '/login'
+    | '/privacy'
+    | '/signup'
+    | '/terms'
+    | '/admin/accounting'
+    | '/admin/bulk-delivery'
+    | '/admin/delivery-boys'
+    | '/admin/invoices'
+    | '/admin/payments'
+    | '/admin/products'
+    | '/admin/profile'
+    | '/admin/reports'
+    | '/admin/routes'
+    | '/admin/subscription'
+    | '/delivery/history'
+    | '/delivery/queue'
+    | '/sales/$orderId'
+    | '/sales/new'
+    | '/sales/walk-in'
+    | '/superadmin/contact-enquiries'
+    | '/superadmin/create'
+    | '/superadmin/payments'
+    | '/superadmin/reports'
+    | '/superadmin/tenants'
+    | '/admin/'
+    | '/delivery/'
+    | '/sales/'
+    | '/superadmin/'
+    | '/admin/accounting/account-heads'
+    | '/admin/accounting/balance-sheet'
+    | '/admin/accounting/ledger'
+    | '/admin/accounting/pnl'
+    | '/admin/accounting/trial-balance'
+    | '/admin/accounting/vouchers'
+    | '/admin/customers/$customerId'
+    | '/admin/invoices/$invoiceId'
+    | '/admin/reports/deliveries'
+    | '/admin/reports/ledger'
+    | '/admin/reports/outstanding'
+    | '/admin/route-sequence/$routeId'
+    | '/admin/subscription/cancel'
+    | '/admin/subscription/success'
+    | '/admin/accounting/'
+    | '/admin/customers/'
+    | '/admin/invoices/'
+    | '/admin/reports/'
+    | '/admin/subscription/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ContactRoute: typeof ContactRoute
+  LoginRoute: typeof LoginRoute
+  PrivacyRoute: typeof PrivacyRoute
+  SignupRoute: typeof SignupRoute
+  TermsRoute: typeof TermsRoute
+  AdminAccountingRoute: typeof AdminAccountingRouteWithChildren
+  AdminBulkDeliveryRoute: typeof AdminBulkDeliveryRoute
+  AdminDeliveryBoysRoute: typeof AdminDeliveryBoysRoute
+  AdminInvoicesRoute: typeof AdminInvoicesRouteWithChildren
+  AdminPaymentsRoute: typeof AdminPaymentsRoute
+  AdminProductsRoute: typeof AdminProductsRoute
+  AdminProfileRoute: typeof AdminProfileRoute
+  AdminReportsRoute: typeof AdminReportsRouteWithChildren
+  AdminRoutesRoute: typeof AdminRoutesRoute
+  AdminSubscriptionRoute: typeof AdminSubscriptionRouteWithChildren
+  DeliveryHistoryRoute: typeof DeliveryHistoryRoute
+  DeliveryQueueRoute: typeof DeliveryQueueRoute
+  SalesOrderIdRoute: typeof SalesOrderIdRoute
+  SalesNewRoute: typeof SalesNewRoute
+  SalesWalkInRoute: typeof SalesWalkInRoute
+  SuperadminContactEnquiriesRoute: typeof SuperadminContactEnquiriesRoute
+  SuperadminCreateRoute: typeof SuperadminCreateRoute
+  SuperadminPaymentsRoute: typeof SuperadminPaymentsRoute
+  SuperadminReportsRoute: typeof SuperadminReportsRoute
+  SuperadminTenantsRoute: typeof SuperadminTenantsRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  DeliveryIndexRoute: typeof DeliveryIndexRoute
+  SalesIndexRoute: typeof SalesIndexRoute
+  SuperadminIndexRoute: typeof SuperadminIndexRoute
+  AdminCustomersCustomerIdRoute: typeof AdminCustomersCustomerIdRoute
+  AdminRouteSequenceRouteIdRoute: typeof AdminRouteSequenceRouteIdRoute
+  AdminCustomersIndexRoute: typeof AdminCustomersIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +659,450 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/signup': {
+      id: '/signup'
+      path: '/signup'
+      fullPath: '/signup'
+      preLoaderRoute: typeof SignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/admin'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/accounting': {
+      id: '/admin/accounting'
+      path: '/admin/accounting'
+      fullPath: '/admin/accounting'
+      preLoaderRoute: typeof AdminAccountingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/bulk-delivery': {
+      id: '/admin/bulk-delivery'
+      path: '/admin/bulk-delivery'
+      fullPath: '/admin/bulk-delivery'
+      preLoaderRoute: typeof AdminBulkDeliveryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/delivery-boys': {
+      id: '/admin/delivery-boys'
+      path: '/admin/delivery-boys'
+      fullPath: '/admin/delivery-boys'
+      preLoaderRoute: typeof AdminDeliveryBoysRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/invoices': {
+      id: '/admin/invoices'
+      path: '/admin/invoices'
+      fullPath: '/admin/invoices'
+      preLoaderRoute: typeof AdminInvoicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/payments': {
+      id: '/admin/payments'
+      path: '/admin/payments'
+      fullPath: '/admin/payments'
+      preLoaderRoute: typeof AdminPaymentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/products': {
+      id: '/admin/products'
+      path: '/admin/products'
+      fullPath: '/admin/products'
+      preLoaderRoute: typeof AdminProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/profile': {
+      id: '/admin/profile'
+      path: '/admin/profile'
+      fullPath: '/admin/profile'
+      preLoaderRoute: typeof AdminProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/reports': {
+      id: '/admin/reports'
+      path: '/admin/reports'
+      fullPath: '/admin/reports'
+      preLoaderRoute: typeof AdminReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/routes': {
+      id: '/admin/routes'
+      path: '/admin/routes'
+      fullPath: '/admin/routes'
+      preLoaderRoute: typeof AdminRoutesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/subscription': {
+      id: '/admin/subscription'
+      path: '/admin/subscription'
+      fullPath: '/admin/subscription'
+      preLoaderRoute: typeof AdminSubscriptionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/delivery/': {
+      id: '/delivery/'
+      path: '/delivery'
+      fullPath: '/delivery/'
+      preLoaderRoute: typeof DeliveryIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/delivery/history': {
+      id: '/delivery/history'
+      path: '/delivery/history'
+      fullPath: '/delivery/history'
+      preLoaderRoute: typeof DeliveryHistoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/delivery/queue': {
+      id: '/delivery/queue'
+      path: '/delivery/queue'
+      fullPath: '/delivery/queue'
+      preLoaderRoute: typeof DeliveryQueueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sales/': {
+      id: '/sales/'
+      path: '/sales'
+      fullPath: '/sales/'
+      preLoaderRoute: typeof SalesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sales/$orderId': {
+      id: '/sales/$orderId'
+      path: '/sales/$orderId'
+      fullPath: '/sales/$orderId'
+      preLoaderRoute: typeof SalesOrderIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sales/new': {
+      id: '/sales/new'
+      path: '/sales/new'
+      fullPath: '/sales/new'
+      preLoaderRoute: typeof SalesNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sales/walk-in': {
+      id: '/sales/walk-in'
+      path: '/sales/walk-in'
+      fullPath: '/sales/walk-in'
+      preLoaderRoute: typeof SalesWalkInRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/': {
+      id: '/superadmin/'
+      path: '/superadmin'
+      fullPath: '/superadmin/'
+      preLoaderRoute: typeof SuperadminIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/contact-enquiries': {
+      id: '/superadmin/contact-enquiries'
+      path: '/superadmin/contact-enquiries'
+      fullPath: '/superadmin/contact-enquiries'
+      preLoaderRoute: typeof SuperadminContactEnquiriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/create': {
+      id: '/superadmin/create'
+      path: '/superadmin/create'
+      fullPath: '/superadmin/create'
+      preLoaderRoute: typeof SuperadminCreateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/payments': {
+      id: '/superadmin/payments'
+      path: '/superadmin/payments'
+      fullPath: '/superadmin/payments'
+      preLoaderRoute: typeof SuperadminPaymentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/reports': {
+      id: '/superadmin/reports'
+      path: '/superadmin/reports'
+      fullPath: '/superadmin/reports'
+      preLoaderRoute: typeof SuperadminReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/tenants': {
+      id: '/superadmin/tenants'
+      path: '/superadmin/tenants'
+      fullPath: '/superadmin/tenants'
+      preLoaderRoute: typeof SuperadminTenantsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/accounting/': {
+      id: '/admin/accounting/'
+      path: '/'
+      fullPath: '/admin/accounting/'
+      preLoaderRoute: typeof AdminAccountingIndexRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/accounting/account-heads': {
+      id: '/admin/accounting/account-heads'
+      path: '/account-heads'
+      fullPath: '/admin/accounting/account-heads'
+      preLoaderRoute: typeof AdminAccountingAccountHeadsRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/accounting/balance-sheet': {
+      id: '/admin/accounting/balance-sheet'
+      path: '/balance-sheet'
+      fullPath: '/admin/accounting/balance-sheet'
+      preLoaderRoute: typeof AdminAccountingBalanceSheetRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/accounting/ledger': {
+      id: '/admin/accounting/ledger'
+      path: '/ledger'
+      fullPath: '/admin/accounting/ledger'
+      preLoaderRoute: typeof AdminAccountingLedgerRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/accounting/pnl': {
+      id: '/admin/accounting/pnl'
+      path: '/pnl'
+      fullPath: '/admin/accounting/pnl'
+      preLoaderRoute: typeof AdminAccountingPnlRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/accounting/trial-balance': {
+      id: '/admin/accounting/trial-balance'
+      path: '/trial-balance'
+      fullPath: '/admin/accounting/trial-balance'
+      preLoaderRoute: typeof AdminAccountingTrialBalanceRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/accounting/vouchers': {
+      id: '/admin/accounting/vouchers'
+      path: '/vouchers'
+      fullPath: '/admin/accounting/vouchers'
+      preLoaderRoute: typeof AdminAccountingVouchersRouteImport
+      parentRoute: typeof AdminAccountingRoute
+    }
+    '/admin/customers/': {
+      id: '/admin/customers/'
+      path: '/admin/customers'
+      fullPath: '/admin/customers/'
+      preLoaderRoute: typeof AdminCustomersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/customers/$customerId': {
+      id: '/admin/customers/$customerId'
+      path: '/admin/customers/$customerId'
+      fullPath: '/admin/customers/$customerId'
+      preLoaderRoute: typeof AdminCustomersCustomerIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/invoices/': {
+      id: '/admin/invoices/'
+      path: '/'
+      fullPath: '/admin/invoices/'
+      preLoaderRoute: typeof AdminInvoicesIndexRouteImport
+      parentRoute: typeof AdminInvoicesRoute
+    }
+    '/admin/invoices/$invoiceId': {
+      id: '/admin/invoices/$invoiceId'
+      path: '/$invoiceId'
+      fullPath: '/admin/invoices/$invoiceId'
+      preLoaderRoute: typeof AdminInvoicesInvoiceIdRouteImport
+      parentRoute: typeof AdminInvoicesRoute
+    }
+    '/admin/reports/': {
+      id: '/admin/reports/'
+      path: '/'
+      fullPath: '/admin/reports/'
+      preLoaderRoute: typeof AdminReportsIndexRouteImport
+      parentRoute: typeof AdminReportsRoute
+    }
+    '/admin/reports/deliveries': {
+      id: '/admin/reports/deliveries'
+      path: '/deliveries'
+      fullPath: '/admin/reports/deliveries'
+      preLoaderRoute: typeof AdminReportsDeliveriesRouteImport
+      parentRoute: typeof AdminReportsRoute
+    }
+    '/admin/reports/ledger': {
+      id: '/admin/reports/ledger'
+      path: '/ledger'
+      fullPath: '/admin/reports/ledger'
+      preLoaderRoute: typeof AdminReportsLedgerRouteImport
+      parentRoute: typeof AdminReportsRoute
+    }
+    '/admin/reports/outstanding': {
+      id: '/admin/reports/outstanding'
+      path: '/outstanding'
+      fullPath: '/admin/reports/outstanding'
+      preLoaderRoute: typeof AdminReportsOutstandingRouteImport
+      parentRoute: typeof AdminReportsRoute
+    }
+    '/admin/route-sequence/$routeId': {
+      id: '/admin/route-sequence/$routeId'
+      path: '/admin/route-sequence/$routeId'
+      fullPath: '/admin/route-sequence/$routeId'
+      preLoaderRoute: typeof AdminRouteSequenceRouteIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/subscription/': {
+      id: '/admin/subscription/'
+      path: '/'
+      fullPath: '/admin/subscription/'
+      preLoaderRoute: typeof AdminSubscriptionIndexRouteImport
+      parentRoute: typeof AdminSubscriptionRoute
+    }
+    '/admin/subscription/cancel': {
+      id: '/admin/subscription/cancel'
+      path: '/cancel'
+      fullPath: '/admin/subscription/cancel'
+      preLoaderRoute: typeof AdminSubscriptionCancelRouteImport
+      parentRoute: typeof AdminSubscriptionRoute
+    }
+    '/admin/subscription/success': {
+      id: '/admin/subscription/success'
+      path: '/success'
+      fullPath: '/admin/subscription/success'
+      preLoaderRoute: typeof AdminSubscriptionSuccessRouteImport
+      parentRoute: typeof AdminSubscriptionRoute
+    }
   }
 }
 
+interface AdminAccountingRouteChildren {
+  AdminAccountingAccountHeadsRoute: typeof AdminAccountingAccountHeadsRoute
+  AdminAccountingBalanceSheetRoute: typeof AdminAccountingBalanceSheetRoute
+  AdminAccountingLedgerRoute: typeof AdminAccountingLedgerRoute
+  AdminAccountingPnlRoute: typeof AdminAccountingPnlRoute
+  AdminAccountingTrialBalanceRoute: typeof AdminAccountingTrialBalanceRoute
+  AdminAccountingVouchersRoute: typeof AdminAccountingVouchersRoute
+  AdminAccountingIndexRoute: typeof AdminAccountingIndexRoute
+}
+
+const AdminAccountingRouteChildren: AdminAccountingRouteChildren = {
+  AdminAccountingAccountHeadsRoute: AdminAccountingAccountHeadsRoute,
+  AdminAccountingBalanceSheetRoute: AdminAccountingBalanceSheetRoute,
+  AdminAccountingLedgerRoute: AdminAccountingLedgerRoute,
+  AdminAccountingPnlRoute: AdminAccountingPnlRoute,
+  AdminAccountingTrialBalanceRoute: AdminAccountingTrialBalanceRoute,
+  AdminAccountingVouchersRoute: AdminAccountingVouchersRoute,
+  AdminAccountingIndexRoute: AdminAccountingIndexRoute,
+}
+
+const AdminAccountingRouteWithChildren = AdminAccountingRoute._addFileChildren(
+  AdminAccountingRouteChildren,
+)
+
+interface AdminInvoicesRouteChildren {
+  AdminInvoicesInvoiceIdRoute: typeof AdminInvoicesInvoiceIdRoute
+  AdminInvoicesIndexRoute: typeof AdminInvoicesIndexRoute
+}
+
+const AdminInvoicesRouteChildren: AdminInvoicesRouteChildren = {
+  AdminInvoicesInvoiceIdRoute: AdminInvoicesInvoiceIdRoute,
+  AdminInvoicesIndexRoute: AdminInvoicesIndexRoute,
+}
+
+const AdminInvoicesRouteWithChildren = AdminInvoicesRoute._addFileChildren(
+  AdminInvoicesRouteChildren,
+)
+
+interface AdminReportsRouteChildren {
+  AdminReportsDeliveriesRoute: typeof AdminReportsDeliveriesRoute
+  AdminReportsLedgerRoute: typeof AdminReportsLedgerRoute
+  AdminReportsOutstandingRoute: typeof AdminReportsOutstandingRoute
+  AdminReportsIndexRoute: typeof AdminReportsIndexRoute
+}
+
+const AdminReportsRouteChildren: AdminReportsRouteChildren = {
+  AdminReportsDeliveriesRoute: AdminReportsDeliveriesRoute,
+  AdminReportsLedgerRoute: AdminReportsLedgerRoute,
+  AdminReportsOutstandingRoute: AdminReportsOutstandingRoute,
+  AdminReportsIndexRoute: AdminReportsIndexRoute,
+}
+
+const AdminReportsRouteWithChildren = AdminReportsRoute._addFileChildren(
+  AdminReportsRouteChildren,
+)
+
+interface AdminSubscriptionRouteChildren {
+  AdminSubscriptionCancelRoute: typeof AdminSubscriptionCancelRoute
+  AdminSubscriptionSuccessRoute: typeof AdminSubscriptionSuccessRoute
+  AdminSubscriptionIndexRoute: typeof AdminSubscriptionIndexRoute
+}
+
+const AdminSubscriptionRouteChildren: AdminSubscriptionRouteChildren = {
+  AdminSubscriptionCancelRoute: AdminSubscriptionCancelRoute,
+  AdminSubscriptionSuccessRoute: AdminSubscriptionSuccessRoute,
+  AdminSubscriptionIndexRoute: AdminSubscriptionIndexRoute,
+}
+
+const AdminSubscriptionRouteWithChildren =
+  AdminSubscriptionRoute._addFileChildren(AdminSubscriptionRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ContactRoute: ContactRoute,
+  LoginRoute: LoginRoute,
+  PrivacyRoute: PrivacyRoute,
+  SignupRoute: SignupRoute,
+  TermsRoute: TermsRoute,
+  AdminAccountingRoute: AdminAccountingRouteWithChildren,
+  AdminBulkDeliveryRoute: AdminBulkDeliveryRoute,
+  AdminDeliveryBoysRoute: AdminDeliveryBoysRoute,
+  AdminInvoicesRoute: AdminInvoicesRouteWithChildren,
+  AdminPaymentsRoute: AdminPaymentsRoute,
+  AdminProductsRoute: AdminProductsRoute,
+  AdminProfileRoute: AdminProfileRoute,
+  AdminReportsRoute: AdminReportsRouteWithChildren,
+  AdminRoutesRoute: AdminRoutesRoute,
+  AdminSubscriptionRoute: AdminSubscriptionRouteWithChildren,
+  DeliveryHistoryRoute: DeliveryHistoryRoute,
+  DeliveryQueueRoute: DeliveryQueueRoute,
+  SalesOrderIdRoute: SalesOrderIdRoute,
+  SalesNewRoute: SalesNewRoute,
+  SalesWalkInRoute: SalesWalkInRoute,
+  SuperadminContactEnquiriesRoute: SuperadminContactEnquiriesRoute,
+  SuperadminCreateRoute: SuperadminCreateRoute,
+  SuperadminPaymentsRoute: SuperadminPaymentsRoute,
+  SuperadminReportsRoute: SuperadminReportsRoute,
+  SuperadminTenantsRoute: SuperadminTenantsRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  DeliveryIndexRoute: DeliveryIndexRoute,
+  SalesIndexRoute: SalesIndexRoute,
+  SuperadminIndexRoute: SuperadminIndexRoute,
+  AdminCustomersCustomerIdRoute: AdminCustomersCustomerIdRoute,
+  AdminRouteSequenceRouteIdRoute: AdminRouteSequenceRouteIdRoute,
+  AdminCustomersIndexRoute: AdminCustomersIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
