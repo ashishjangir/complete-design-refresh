@@ -12,16 +12,16 @@ type Props = {
 
 const toneBg: Record<NonNullable<Props["tone"]>, string> = {
   primary: "bg-primary/10 text-primary",
-  accent: "bg-accent/15 text-accent-foreground",
+  accent: "bg-accent text-accent-foreground",
   success: "bg-success/15 text-success",
   warning: "bg-warning/20 text-warning-foreground",
 };
 
 export function StatCard({ label, value, delta, trend = "up", icon: Icon, tone = "primary" }: Props) {
   return (
-    <div className="rounded-2xl border border-border bg-card p-5 shadow-[var(--shadow-soft)] transition-shadow hover:shadow-[var(--shadow-elegant)]">
+    <div className="group relative overflow-hidden rounded-3xl border border-border bg-card p-5 shadow-[var(--shadow-soft)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[var(--shadow-elegant)]">
       <div className="flex items-center justify-between">
-        <div className={cn("flex h-10 w-10 items-center justify-center rounded-xl", toneBg[tone])}>
+        <div className={cn("flex h-11 w-11 items-center justify-center rounded-2xl", toneBg[tone])}>
           <Icon className="h-5 w-5" />
         </div>
         {delta && (
@@ -37,8 +37,8 @@ export function StatCard({ label, value, delta, trend = "up", icon: Icon, tone =
           </span>
         )}
       </div>
-      <div className="mt-4 text-2xl font-bold tracking-tight md:text-3xl">{value}</div>
-      <div className="mt-1 text-sm text-muted-foreground">{label}</div>
+      <div className="mt-5 font-display text-3xl font-extrabold tracking-tight md:text-4xl">{value}</div>
+      <div className="mt-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">{label}</div>
     </div>
   );
 }

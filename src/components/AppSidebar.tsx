@@ -53,7 +53,7 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
     <TooltipProvider delayDuration={200}>
       <aside
         className={cn(
-          "hidden lg:flex shrink-0 flex-col border-r border-border bg-sidebar transition-all duration-200 ease-in-out",
+          "hidden lg:flex shrink-0 flex-col border-r border-sidebar-border bg-sidebar text-sidebar-foreground transition-all duration-200 ease-in-out",
           "sticky top-0 h-[100dvh]",
           collapsed ? "w-[60px]" : "w-64",
         )}
@@ -66,23 +66,22 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
           )}
         >
           <div
-            className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)]"
-            style={{ backgroundImage: "var(--gradient-primary)" }}
+            className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground shadow-[var(--shadow-glow)]"
           >
             <Truck className="h-5 w-5" />
-            <span className="absolute -bottom-0.5 -right-0.5 flex h-3 w-3 items-center justify-center rounded-full bg-success ring-2 ring-background" />
+            <span className="absolute -bottom-0.5 -right-0.5 flex h-3 w-3 items-center justify-center rounded-full bg-success ring-2 ring-sidebar" />
           </div>
           {!collapsed && (
             <div className="min-w-0">
-              <div className="text-base font-bold tracking-tight">SipTrack</div>
-              <div className="text-xs text-muted-foreground">{roleSubtitle}</div>
+              <div className="font-display text-lg font-extrabold tracking-tight text-sidebar-accent-foreground">SipTrack</div>
+              <div className="text-xs text-sidebar-foreground/60">{roleSubtitle}</div>
             </div>
           )}
         </div>
 
         {/* Section label */}
         {!collapsed && (
-          <div className="px-3 pt-4 pb-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+          <div className="px-3 pt-4 pb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-sidebar-foreground/50">
             {roleLabel}
           </div>
         )}
@@ -109,8 +108,8 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
                         className={cn(
                           "flex h-10 w-full items-center justify-center rounded-lg transition-colors",
                           isGroupActive
-                            ? "bg-primary text-primary-foreground shadow-[var(--shadow-soft)]"
-                            : "text-sidebar-foreground hover:bg-sidebar-accent",
+                            ? "bg-sidebar-primary text-sidebar-primary-foreground font-semibold shadow-[var(--shadow-glow)]"
+                            : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                         )}
                       >
                         <ActiveIcon className="h-4 w-4" />
@@ -129,10 +128,10 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
                     type="button"
                     onClick={() => toggleGroup(it.to)}
                     className={cn(
-                      "w-full flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
+                      "w-full flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors",
                       isGroupActive
-                        ? "text-primary bg-primary/8"
-                        : "text-sidebar-foreground hover:bg-sidebar-accent",
+                        ? "text-sidebar-accent-foreground bg-sidebar-accent"
+                        : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                     )}
                   >
                     <Icon className="h-4 w-4 shrink-0" />
@@ -146,7 +145,7 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
                   </button>
 
                   {isOpen && (
-                    <div className="ml-3 mt-0.5 mb-1 space-y-0.5 border-l border-border pl-3">
+                    <div className="ml-3 mt-0.5 mb-1 space-y-0.5 border-l border-sidebar-border pl-3">
                       {it.children.map((child) => {
                         const ChildIcon = child.icon;
                         const childActive = location.pathname === child.to;
@@ -157,8 +156,8 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
                             className={cn(
                               "flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-medium transition-colors",
                               childActive
-                                ? "bg-primary text-primary-foreground shadow-[var(--shadow-soft)]"
-                                : "text-sidebar-foreground hover:bg-sidebar-accent",
+                                ? "bg-sidebar-primary text-sidebar-primary-foreground font-semibold shadow-[var(--shadow-glow)]"
+                                : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                             )}
                           >
                             <ChildIcon className="h-3.5 w-3.5" />
@@ -183,8 +182,8 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
                       className={cn(
                         "flex h-10 w-full items-center justify-center rounded-lg transition-colors",
                         active
-                          ? "bg-primary text-primary-foreground shadow-[var(--shadow-soft)]"
-                          : "text-sidebar-foreground hover:bg-sidebar-accent",
+                          ? "bg-sidebar-primary text-sidebar-primary-foreground font-semibold shadow-[var(--shadow-glow)]"
+                          : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                       )}
                     >
                       <Icon className="h-4 w-4" />
@@ -202,10 +201,10 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
                 key={it.to}
                 to={it.to}
                 className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
+                  "flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors",
                   active
-                    ? "bg-primary text-primary-foreground shadow-[var(--shadow-soft)]"
-                    : "text-sidebar-foreground hover:bg-sidebar-accent",
+                    ? "bg-sidebar-primary text-sidebar-primary-foreground font-semibold shadow-[var(--shadow-glow)]"
+                    : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                 )}
               >
                 <Icon className="h-4 w-4" />
@@ -222,7 +221,7 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
           type="button"
           onClick={() => setCollapsed((v) => !v)}
           className={cn(
-            "flex items-center border-t border-sidebar-border py-3 text-muted-foreground transition-colors hover:bg-sidebar-accent hover:text-foreground",
+            "flex items-center border-t border-sidebar-border py-3 text-sidebar-foreground/60 transition-colors hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
             collapsed ? "justify-center px-0" : "gap-2 px-4",
           )}
           aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
