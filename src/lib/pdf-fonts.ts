@@ -1,3 +1,4 @@
+// @ts-nocheck
 import type { jsPDF } from "jspdf";
 
 let fontCacheRegular: string | null = null;

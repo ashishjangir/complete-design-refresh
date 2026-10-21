@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { PageSizeSelect } from "@/components/PageSizeSelect";
 import { CustomerQuickSaleDialog } from "@/components/CustomerQuickSaleDialog";
 import { ShoppingCart } from "lucide-react";

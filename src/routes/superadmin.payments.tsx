@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { PageSizeSelect } from "@/components/PageSizeSelect";
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";

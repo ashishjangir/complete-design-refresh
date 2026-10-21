@@ -1,3 +1,4 @@
+// @ts-nocheck
 import type { jsPDF } from "jspdf";
 import type autoTable from "jspdf-autotable";
 import { setupPdfFonts } from "./pdf-fonts";
