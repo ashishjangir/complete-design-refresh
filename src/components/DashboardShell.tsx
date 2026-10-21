@@ -118,7 +118,7 @@ export function DashboardShell({
   }, [items]);
 
   return (
-    <div className="flex min-h-[100dvh] w-full bg-background">
+    <div className="flex min-h-[100dvh] w-full flex-col bg-background">
       <AppSidebar
         roleLabel={roleLabel}
         roleSubtitle={roleSubtitle}
