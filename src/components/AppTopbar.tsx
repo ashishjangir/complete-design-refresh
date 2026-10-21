@@ -81,7 +81,7 @@ export function AppTopbar({ title, subtitle, user: explicitUser }: Props) {
         </div>
 
         <div className="min-w-0 flex-1">
-          <h1 className="truncate text-[17px] font-bold tracking-tight md:text-2xl">{title}</h1>
+          <h1 className="truncate font-display text-[19px] font-extrabold tracking-tight md:text-3xl">{title}</h1>
           {subtitle && (
             <p className="hidden text-sm text-muted-foreground sm:block">{subtitle}</p>
           )}
@@ -119,7 +119,7 @@ export function AppTopbar({ title, subtitle, user: explicitUser }: Props) {
             )}
           </Button>
 
-          <div className="flex items-center gap-2 rounded-full border border-border bg-card pl-1 pr-2 py-1 md:pr-3">
+          <div className="flex items-center gap-2 rounded-full border border-border bg-card pl-1 pr-2 py-1 shadow-[var(--shadow-soft)] md:pr-3">
             <div
               className="flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold text-primary-foreground"
               style={{ backgroundImage: "var(--gradient-primary)" }}
