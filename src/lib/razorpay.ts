@@ -114,7 +114,7 @@ export async function launchCheckout(args: LaunchCheckoutArgs): Promise<LaunchOu
         order_id: session.gateway_order_id,
         prefill,
         notes: { order_code: session.order_code },
-        theme: { color: "#2563eb" },
+        theme: { color: "#4c6fb0" },
         handler: (resp: RazorpayPaymentResponse) => onSuccess(resp),
         modal: { ondismiss: () => onDismiss() },
       });

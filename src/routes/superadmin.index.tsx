@@ -87,12 +87,12 @@ function SuperAdminDashboard() {
               <AreaChart data={revenueSeries} margin={{ top: 10, right: 10, bottom: 0, left: -10 }}>
                 <defs>
                   <linearGradient id="rev" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="oklch(0.52 0.16 252)" stopOpacity={0.4} />
-                    <stop offset="100%" stopColor="oklch(0.52 0.16 252)" stopOpacity={0} />
+                    <stop offset="0%" stopColor="oklch(0.58 0.085 258)" stopOpacity={0.4} />
+                    <stop offset="100%" stopColor="oklch(0.58 0.085 258)" stopOpacity={0} />
                   </linearGradient>
                   <linearGradient id="sub" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="oklch(0.74 0.14 200)" stopOpacity={0.4} />
-                    <stop offset="100%" stopColor="oklch(0.74 0.14 200)" stopOpacity={0} />
+                    <stop offset="0%" stopColor="oklch(0.74 0.07 200)" stopOpacity={0.4} />
+                    <stop offset="100%" stopColor="oklch(0.74 0.07 200)" stopOpacity={0} />
                   </linearGradient>
                 </defs>
                 <CartesianGrid stroke="oklch(0.92 0.012 235)" vertical={false} />
@@ -106,8 +106,8 @@ function SuperAdminDashboard() {
                     fontSize: 12,
                   }}
                 />
-                <Area type="monotone" dataKey="revenue" stroke="oklch(0.52 0.16 252)" strokeWidth={2.5} fill="url(#rev)" />
-                <Area type="monotone" dataKey="subs" stroke="oklch(0.74 0.14 200)" strokeWidth={2.5} fill="url(#sub)" />
+                <Area type="monotone" dataKey="revenue" stroke="oklch(0.58 0.085 258)" strokeWidth={2.5} fill="url(#rev)" />
+                <Area type="monotone" dataKey="subs" stroke="oklch(0.74 0.07 200)" strokeWidth={2.5} fill="url(#sub)" />
               </AreaChart>
             </ResponsiveContainer>
             )}
