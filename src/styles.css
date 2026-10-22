@@ -8,8 +8,10 @@
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-xl: calc(var(--radius) + 2px);
+  --radius-2xl: calc(var(--radius) + 4px);
+  --radius-3xl: calc(var(--radius) + 6px);
+  --radius-4xl: calc(var(--radius) + 8px);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -48,7 +50,7 @@
 }
 
 :root {
-  --radius: 1rem;
+  --radius: 0.5rem;
 
   /* Light airy canvas, soft blue brand, warm gold touch */
   --background: oklch(0.985 0.004 250);
@@ -233,7 +235,7 @@
     overflow-y: auto !important;
     overflow-x: hidden !important;
     box-sizing: border-box !important;
-    border-radius: 1.25rem 1.25rem 0 0 !important;
+    border-radius: 0.75rem 0.75rem 0 0 !important;
     border-bottom: 0 !important;
     padding: 1.75rem 1.25rem
              calc(1.5rem + env(safe-area-inset-bottom, 0px)) !important;
