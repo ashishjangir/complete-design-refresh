@@ -48,7 +48,7 @@ function ReportsPage() {
                   <XAxis dataKey="month" tickLine={false} axisLine={false} className="text-xs" />
                   <YAxis tickLine={false} axisLine={false} className="text-xs" />
                   <Tooltip contentStyle={{ background: "var(--card)", border: "1px solid var(--border)", borderRadius: 12, fontSize: 12 }} />
-                  <Bar dataKey="subs" fill="oklch(0.52 0.16 252)" radius={[8, 8, 0, 0]} />
+                  <Bar dataKey="subs" fill="oklch(0.58 0.085 258)" radius={[8, 8, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}
@@ -68,7 +68,7 @@ function ReportsPage() {
                   <XAxis dataKey="month" tickLine={false} axisLine={false} className="text-xs" />
                   <YAxis tickLine={false} axisLine={false} className="text-xs" />
                   <Tooltip contentStyle={{ background: "var(--card)", border: "1px solid var(--border)", borderRadius: 12, fontSize: 12 }} />
-                  <Bar dataKey="revenue" fill="oklch(0.74 0.14 200)" radius={[8, 8, 0, 0]} />
+                  <Bar dataKey="revenue" fill="oklch(0.74 0.07 200)" radius={[8, 8, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}
