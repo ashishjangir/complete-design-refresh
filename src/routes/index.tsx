@@ -183,7 +183,7 @@ function Landing() {
 
           {/* Product preview */}
           <div className="relative mx-auto mt-16 max-w-5xl">
-            <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-primary/20 via-accent/10 to-primary-glow/20 blur-2xl" />
+            <div className="absolute -inset-4 -z-10 rounded-3xl bg-gradient-to-br from-primary/20 via-accent/10 to-primary-glow/20 blur-2xl" />
             <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-2xl">
               <div className="flex items-center justify-between border-b border-border bg-secondary/60 px-4 py-3">
                 <div className="flex items-center gap-1.5">
@@ -474,7 +474,7 @@ function Landing() {
 
       {/* CTA */}
       <section className="px-6 pb-24">
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] p-10 md:p-16 text-primary-foreground shadow-[var(--shadow-elegant)]" style={{ backgroundImage: "var(--gradient-hero)" }}>
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-2xl p-10 md:p-16 text-primary-foreground shadow-[var(--shadow-elegant)]" style={{ backgroundImage: "var(--gradient-hero)" }}>
           <div className="absolute -top-20 -right-20 h-72 w-72 rounded-full bg-accent/30 blur-3xl" />
           <div className="absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-primary-glow/40 blur-3xl" />
           <div className="relative grid gap-8 md:grid-cols-[1.5fr_1fr] md:items-center">
