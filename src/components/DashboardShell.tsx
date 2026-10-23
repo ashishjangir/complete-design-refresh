@@ -119,13 +119,13 @@ export function DashboardShell({
 
   return (
     <div className="flex min-h-[100dvh] w-full flex-col bg-background">
+      <AppTopbar title={title} subtitle={subtitle} user={user} />
       <AppSidebar
         roleLabel={roleLabel}
         roleSubtitle={roleSubtitle}
         items={items}
       />
       <div className="flex min-w-0 flex-1 flex-col">
-        <AppTopbar title={title} subtitle={subtitle} user={user} />
         {/* Bottom padding makes room for the fixed mobile nav + iPhone home bar. */}
         <main
           className="flex-1 px-4 py-5 md:px-8 md:py-8 lg:pb-8"

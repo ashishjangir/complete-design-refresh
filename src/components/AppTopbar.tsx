@@ -69,15 +69,18 @@ export function AppTopbar({ title, subtitle, user: explicitUser }: Props) {
   return (
     <>
       <header className="safe-pad-top sticky top-0 z-30 flex flex-row items-center justify-between gap-3 border-b border-border bg-background/85 px-4 py-2.5 backdrop-blur-xl md:px-8 md:py-4">
-        {/* Brand mark — only visible on mobile where the sidebar is hidden */}
-        <div className="relative mr-1 flex shrink-0 lg:hidden">
-          <div
-            className="flex h-8 w-8 items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)]"
-            style={{ backgroundImage: "var(--gradient-primary)" }}
-          >
-            <Truck className="h-4 w-4" />
+        {/* Brand mark */}
+        <div className="mr-1 flex shrink-0 items-center gap-2.5 lg:mr-4 lg:border-r lg:border-border lg:pr-6">
+          <div className="relative">
+            <div
+              className="flex h-8 w-8 items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)] lg:h-10 lg:w-10"
+              style={{ backgroundImage: "var(--gradient-primary)" }}
+            >
+              <Truck className="h-4 w-4 lg:h-5 lg:w-5" />
+            </div>
+            <span className="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 items-center justify-center rounded-full bg-success ring-2 ring-background" />
           </div>
-          <span className="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 items-center justify-center rounded-full bg-success ring-2 ring-background" />
+          <span className="hidden font-display text-lg font-extrabold tracking-tight lg:inline">SipTrack</span>
         </div>
 
         <div className="min-w-0 flex-1">
