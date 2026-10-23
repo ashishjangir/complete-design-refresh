@@ -1,5 +1,5 @@
 import { Link, useLocation } from "@tanstack/react-router";
-import { Truck, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { LucideIcon } from "lucide-react";
 import {
@@ -35,22 +35,8 @@ export function AppSidebar({ roleLabel, roleSubtitle, items }: Props) {
   const location = useLocation();
 
   return (
-    <div className="hidden lg:block sticky top-0 z-40 border-b border-sidebar-border bg-sidebar text-sidebar-foreground">
-      <div className="flex items-center gap-6 px-8 py-3">
-        <Link to="/" className="flex shrink-0 items-center gap-3">
-          <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground shadow-[var(--shadow-glow)]">
-            <Truck className="h-5 w-5" />
-            <span className="absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full bg-success ring-2 ring-sidebar" />
-          </div>
-          <div className="min-w-0 leading-tight">
-            <div className="font-display text-lg font-extrabold tracking-tight text-sidebar-accent-foreground">
-              SipTrack
-            </div>
-            <div className="truncate text-[11px] text-sidebar-foreground/60">
-              {roleLabel ? `${roleLabel} · ${roleSubtitle}` : roleSubtitle}
-            </div>
-          </div>
-        </Link>
+    <div className="hidden lg:block border-b border-sidebar-border bg-sidebar text-sidebar-foreground">
+      <div className="flex items-center gap-6 px-8 py-2">
 
         <nav className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto">
           {items.map((it) => {
