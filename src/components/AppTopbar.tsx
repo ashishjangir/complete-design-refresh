@@ -68,9 +68,9 @@ export function AppTopbar({ title, subtitle, user: explicitUser }: Props) {
 
   return (
     <>
-      <header className="safe-pad-top sticky top-0 z-30 flex flex-row items-center justify-between gap-3 border-b border-border bg-background/85 px-4 py-2.5 backdrop-blur-xl md:px-8 md:py-4">
+      <header className="safe-pad-top sticky top-0 z-30 flex flex-row items-center justify-between gap-3 text-on-ink shadow-[var(--shadow-elegant)] px-4 py-2.5 [&_.text-muted-foreground]:text-on-ink/70 [&_button]:text-on-ink [&_button:hover]:bg-on-ink/10" style={{ backgroundImage: "var(--gradient-header)" }} data-x=" md:px-8 md:py-4">
         {/* Brand mark */}
-        <div className="mr-1 flex shrink-0 items-center gap-2.5 lg:mr-4 lg:border-r lg:border-border lg:pr-6">
+        <div className="mr-1 flex shrink-0 items-center gap-2.5 lg:mr-4 lg:border-r lg:border-on-ink/15 lg:pr-6">
           <div className="relative">
             <div
               className="flex h-8 w-8 items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)] lg:h-10 lg:w-10"
@@ -122,7 +122,7 @@ export function AppTopbar({ title, subtitle, user: explicitUser }: Props) {
             )}
           </Button>
 
-          <div className="flex items-center gap-2 rounded-full border border-border bg-card pl-1 pr-2 py-1 shadow-[var(--shadow-soft)] md:pr-3">
+          <div className="flex items-center gap-2 rounded-full border border-on-ink/15 bg-on-ink/10 pl-1 pr-2 py-1 shadow-[var(--shadow-soft)] md:pr-3">
             <div
               className="flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold text-primary-foreground"
               style={{ backgroundImage: "var(--gradient-primary)" }}
