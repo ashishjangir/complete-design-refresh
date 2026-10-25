@@ -1,3 +1,4 @@
+import logoIcon from "@/assets/logo-icon.png";
 import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Truck, ArrowRight, Lock, Phone, Mail, Building2, User, Eye, EyeOff } from "lucide-react";
@@ -114,7 +115,7 @@ function LoginPage() {
       <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 text-primary-foreground">
         <Link to="/" className="flex items-center gap-2.5">
           <div className="relative flex h-9 w-9 items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)]" style={{ backgroundImage: "var(--gradient-primary)" }}>
-            <Truck className="h-4 w-4" />
+            <img src={logoIcon} alt="SipTrack" className="absolute inset-0 h-full w-full rounded-xl object-cover" />
             <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-success ring-2 ring-card" />
           </div>
           <span className="text-lg font-bold tracking-tight">SipTrack</span>
