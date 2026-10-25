@@ -54,61 +54,62 @@
 :root {
   --radius: 0.5rem;
 
-  /* Light airy canvas, soft blue brand, warm gold touch */
-  --background: oklch(0.975 0.004 220);
-  --foreground: oklch(0.22 0.02 235);
+  /* Simple light-blue theme: white canvas, soft sky-blue brand */
+  --background: oklch(0.982 0.006 240);
+  --foreground: oklch(0.25 0.03 250);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.02 235);
+  --card-foreground: oklch(0.25 0.03 250);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.02 235);
+  --popover-foreground: oklch(0.25 0.03 250);
 
-  --primary: oklch(0.52 0.09 195);
+  --primary: oklch(0.6 0.1 240);
   --primary-foreground: oklch(0.99 0 0);
-  --primary-glow: oklch(0.72 0.1 185);
+  --primary-glow: oklch(0.78 0.08 235);
 
-  --secondary-blue: oklch(0.72 0.07 250);
-  --secondary: oklch(0.955 0.008 215);
-  --secondary-foreground: oklch(0.36 0.07 200);
+  --secondary-blue: oklch(0.78 0.07 235);
+  --secondary: oklch(0.96 0.015 238);
+  --secondary-foreground: oklch(0.4 0.08 245);
 
-  --muted: oklch(0.965 0.006 250);
-  --muted-foreground: oklch(0.55 0.02 260);
+  --muted: oklch(0.965 0.008 240);
+  --muted-foreground: oklch(0.55 0.025 250);
 
-  --accent: oklch(0.95 0.025 190);
-  --accent-foreground: oklch(0.36 0.07 200);
+  --accent: oklch(0.95 0.025 235);
+  --accent-foreground: oklch(0.4 0.08 245);
 
-  --success: oklch(0.62 0.15 150);
+  --success: oklch(0.62 0.13 150);
   --success-foreground: oklch(0.99 0 0);
-  --warning: oklch(0.8 0.15 70);
+  --warning: oklch(0.8 0.14 70);
   --warning-foreground: oklch(0.25 0.04 60);
-  --destructive: oklch(0.6 0.2 25);
+  --destructive: oklch(0.6 0.18 25);
   --destructive-foreground: oklch(0.99 0 0);
 
-  --border: oklch(0.91 0.008 220);
-  --input: oklch(0.89 0.01 220);
-  --ring: oklch(0.52 0.09 195);
+  --border: oklch(0.92 0.012 240);
+  --input: oklch(0.9 0.014 240);
+  --ring: oklch(0.6 0.1 240);
 
-  --gradient-primary: linear-gradient(135deg, oklch(0.52 0.09 195), oklch(0.6 0.1 175));
-  --gradient-accent: linear-gradient(135deg, oklch(0.9 0.08 85), oklch(0.95 0.05 95));
-  --gradient-hero: radial-gradient(120% 90% at 0% 0%, oklch(0.4 0.08 195) 0%, oklch(0.24 0.03 230) 60%);
-  --gradient-soft: linear-gradient(180deg, oklch(0.99 0.004 250) 0%, oklch(0.96 0.012 250) 100%);
+  --gradient-primary: linear-gradient(135deg, oklch(0.6 0.1 240), oklch(0.7 0.09 230));
+  --gradient-accent: linear-gradient(135deg, oklch(0.95 0.03 235), oklch(0.98 0.015 240));
+  --gradient-hero: radial-gradient(120% 90% at 0% 0%, oklch(0.62 0.1 238) 0%, oklch(0.5 0.09 248) 70%);
+  --gradient-soft: linear-gradient(180deg, oklch(0.99 0.005 240) 0%, oklch(0.965 0.015 238) 100%);
 
-  --shadow-soft: 0 1px 2px oklch(0.25 0.02 260 / 0.04), 0 8px 24px -12px oklch(0.25 0.02 260 / 0.12);
-  --shadow-elegant: 0 18px 40px -20px oklch(0.52 0.09 195 / 0.3);
-  --shadow-glow: 0 0 0 1px oklch(0.52 0.09 195 / 0.16), 0 10px 30px -8px oklch(0.52 0.09 195 / 0.22);
+  --shadow-soft: 0 1px 2px oklch(0.3 0.03 250 / 0.04), 0 6px 18px -10px oklch(0.3 0.03 250 / 0.1);
+  --shadow-elegant: 0 14px 32px -18px oklch(0.6 0.1 240 / 0.3);
+  --shadow-glow: 0 0 0 1px oklch(0.6 0.1 240 / 0.15), 0 8px 24px -8px oklch(0.6 0.1 240 / 0.2);
 
   /* Menu: light white panel */
   --sidebar: oklch(1 0 0);
-  --sidebar-foreground: oklch(0.35 0.03 260);
-  --sidebar-primary: oklch(0.52 0.09 195);
+  --sidebar-foreground: oklch(0.4 0.03 250);
+  --sidebar-primary: oklch(0.6 0.1 240);
   --sidebar-primary-foreground: oklch(0.99 0 0);
-  --sidebar-accent: oklch(0.96 0.012 250);
-  --sidebar-accent-foreground: oklch(0.36 0.07 200);
-  --sidebar-border: oklch(0.92 0.008 250);
-  --sidebar-ring: oklch(0.52 0.09 195);
+  --sidebar-accent: oklch(0.96 0.02 238);
+  --sidebar-accent-foreground: oklch(0.4 0.08 245);
+  --sidebar-border: oklch(0.92 0.012 240);
+  --sidebar-ring: oklch(0.6 0.1 240);
 
-  --ink: oklch(0.24 0.03 230);
-  --ink-2: oklch(0.3 0.04 215);
-  --on-ink: oklch(0.97 0.006 200);
+  /* Top header: light blue strip with dark text */
+  --ink: oklch(0.95 0.025 238);
+  --ink-2: oklch(0.97 0.015 238);
+  --on-ink: oklch(0.3 0.05 248);
   --gradient-header: linear-gradient(90deg, var(--ink), var(--ink-2));
   --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
