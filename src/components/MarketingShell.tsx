@@ -1,3 +1,4 @@
+import logoIcon from "@/assets/logo-icon.png";
 // Shared header + footer for the public marketing pages
 // (landing, pricing, privacy, terms, contact). Keeps the chrome
 // consistent so visitors always see the same nav / brand bar.
@@ -14,7 +15,7 @@ export function SipTrackMark({ size = "md" }: { size?: "sm" | "md" }) {
       className={`relative flex ${box} items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)]`}
       style={{ backgroundImage: "var(--gradient-primary)" }}
     >
-      <Truck className={icon} />
+      <img src={logoIcon} alt="SipTrack" className="absolute inset-0 h-full w-full rounded-xl object-cover" />
       <span className="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 items-center justify-center rounded-full bg-success ring-2 ring-background" />
     </div>
   );

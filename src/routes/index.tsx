@@ -1,3 +1,4 @@
+import logoIcon from "@/assets/logo-icon.png";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   Truck, Briefcase, Bike, ArrowRight, CheckCircle2, BarChart3, MapPin, Shield,
@@ -58,7 +59,7 @@ function SipTrackMark({ size = "md" }: { size?: "sm" | "md" }) {
     <div
       className={`relative flex ${box} items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-[var(--shadow-elegant)]`}
     >
-      <Truck className={icon} />
+      <img src={logoIcon} alt="SipTrack" className="absolute inset-0 h-full w-full rounded-xl object-cover" />
       <span className="absolute -bottom-0.5 -right-0.5 flex h-2.5 w-2.5 items-center justify-center rounded-full bg-success ring-2 ring-background" />
     </div>
   );

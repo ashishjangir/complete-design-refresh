@@ -1,3 +1,4 @@
+import logoIcon from "@/assets/logo-icon.png";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
@@ -107,7 +108,7 @@ function SignupPage() {
             className="relative flex h-9 w-9 items-center justify-center rounded-xl text-primary-foreground shadow-[var(--shadow-elegant)]"
             style={{ backgroundImage: "var(--gradient-primary)" }}
           >
-            <Truck className="h-4 w-4" />
+            <img src={logoIcon} alt="SipTrack" className="absolute inset-0 h-full w-full rounded-xl object-cover" />
             <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-success ring-2 ring-card" />
           </div>
           <span className="text-lg font-bold tracking-tight">SipTrack</span>
